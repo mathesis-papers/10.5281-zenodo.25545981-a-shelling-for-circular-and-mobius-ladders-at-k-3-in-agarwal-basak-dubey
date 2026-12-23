@@ -5,13 +5,15 @@
 We answer Question 9.3 of Agarwal, Basak, Dubey and Ghosh (arXiv:2612.16996v1, §9.3, p. 32) affirmatively for k = 3 by constructing a shelling for both the circular and the Möbius ladder on 2n vertices for every n ≥ 5. We group disconnected triples by their least vertex and order their complements accordingly. The first vertex has three later neighbors, so we move the triple of these neighbors to the end and give one of them priority in the second block. The same construction works for a connected graph of maximum degree three whenever a vertex has three independent neighbors, two of which have just one common neighbor.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25545982](https://doi.org/10.5281/zenodo.25545982)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25545981](https://doi.org/10.5281/zenodo.25545981)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [agarwal-basak-dubey-ghosh-ladder-cut3-shellability](https://mathesis-omega-research.apps.chrono-ai.fun/papers/agarwal-basak-dubey-ghosh-ladder-cut3-shellability?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A shelling for circular and Möbius ladders at k = 3 in Agarwal, Basak, Dubey and Ghosh's question. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/agarwal-basak-dubey-ghosh-ladder-cut3-shellability?version=2
+Haobo Ma, Wenlin Zhang (2026). A shelling for circular and Möbius ladders at k = 3 in Agarwal, Basak, Dubey and Ghosh's question. Mathesis, version 2. https://doi.org/10.5281/zenodo.25545982
 
 ## Statement progress
 
